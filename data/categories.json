@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "espejos-de-mano",
+    "name": "Espejos de Mano",
+    "short": "Clásicos, ergonómicos y doble cara",
+    "intro": "Comparativas reales y análisis técnicos de espejos de mano clásicos, de madera, acetato, baño y mango ergonómico con cristal libre de distorsión.",
+    "order": 1,
+    "color": "champagne",
+    "icon": "mirror"
+  },
+  {
+    "slug": "espejos-con-luz-led",
+    "name": "Espejos con Luz LED",
+    "short": "USB-C, CRI >90 y luz regulable",
+    "intro": "Guías de espejos de mano y tocador con iluminación LED recargable, temperaturas 3000K/4500K/6000K e índice CRI fiel para no fallar en el tono de base.",
+    "order": 2,
+    "color": "amber",
+    "icon": "light"
+  },
+  {
+    "slug": "espejos-de-aumento",
+    "name": "Espejos de Aumento",
+    "short": "Óptica 3x, 5x, 10x, 15x y 20x",
+    "intro": "Selección y técnica de uso de espejos cóncavos de aumento sin mareo ni deformación periférica para cejas, delineado, poros, lentillas y presbicia.",
+    "order": 3,
+    "color": "rose",
+    "icon": "zoom"
+  },
+  {
+    "slug": "espejos-de-bolsillo",
+    "name": "Espejos de Bolsillo y Viaje",
+    "short": "Compactos, plegables y de bolso",
+    "intro": "Espejos compactos ultrafinos para bolso, cartera, neceser y cabina de avión: bisagras metálicas, cierres magnéticos, modelos plegables con soporte y LED portátil.",
+    "order": 4,
+    "color": "sage",
+    "icon": "compact"
+  },
+  {
+    "slug": "espejos-barberia-peluqueria",
+    "name": "Barbería y Peluquería",
+    "short": "Nuca, salón profesional y estética",
+    "intro": "Espejos de mano grandes y extragrandes con agarre antideslizante, peso equilibrado y cristal amplio para barberos, peluqueros, estilistas y gabinetes estéticos.",
+    "order": 5,
+    "color": "slate",
+    "icon": "salon"
+  },
+  {
+    "slug": "espejos-vintage-decorativos",
+    "name": "Espejos Vintage y Decorativos",
+    "short": "Latón, artesanales y cultura del espejo",
+    "intro": "Espejos de mano vintage, estilo princesa, acabados en bronce o plata envejecida, piezas de colección, historia del espejo y decoración luminosa del tocador.",
+    "order": 6,
+    "color": "champagne",
+    "icon": "vintage"
+  },
+  {
+    "slug": "cuidado-y-optica-espejos",
+    "name": "Óptica y Cuidado del Espejo",
+    "short": "Distancia focal, limpieza y mantenimiento",
+    "intro": "Manuales técnicos sobre distancia focal según aumento, limpieza sin rayas ni corrosión del plateado, tratamiento antivaho y cuidado de baterías LED y marcos.",
+    "order": 7,
+    "color": "sage",
+    "icon": "optics"
+  },
+  {
+    "slug": "tocador-y-maquillaje",
+    "name": "Tocador y Maquillaje de Precisión",
+    "short": "Rutinas, piel madura, sensible y accesorios",
+    "intro": "Organizadores de tocador, brochas y rutinas de precisión para piel madura, piel sensible, ojos y maquillaje de noche aprovechando la luz y el aumento adecuados.",
+    "order": 8,
+    "color": "rose",
+    "icon": "vanity"
+  }
+]

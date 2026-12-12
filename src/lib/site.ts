@@ -1,0 +1,10 @@
+export const SITE_URL = "https://espejodemano.com";
+export const SITE_NAME = "EspejoDeMano.com";
+export const SITE_TAGLINE = "Guía Técnica de Espejos de Mano, Óptica LED, Aumento y Tocador";
+export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
+export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_CITY = "Lima, Perú";
+export const OWNER_EMAIL = "info@charlielingan.com";
+export const PER_PAGE = 30;
+export const REVALIDATE_SECONDS = 86400;
+export const LAUNCH_DATE = "2026-12-12";

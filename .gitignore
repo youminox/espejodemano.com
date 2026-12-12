@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables & local secrets
+.env*.local
+
+# TypeScript & OS metadata
+*.tsbuildinfo
+.DS_Store
+
+# Raw WordPress XML backups (kept local, migrated cleanly into content/wp/)
+*.WordPress.*.xml

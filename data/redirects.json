@@ -1,0 +1,922 @@
+[
+  {
+    "source": "/privacy-policy/",
+    "destination": "/politica-privacidad/",
+    "reason": "page_es_slug"
+  },
+  {
+    "source": "/hola-hablamos/",
+    "destination": "/contacto/",
+    "reason": "page_contact"
+  },
+  {
+    "source": "/curiosidades/descubre-que-son-los-espejos-y-como-se-clasifican/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-que-es-un-espejo-y-como-funciona/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/como-saber-si-es-un-espejo-de-dos-caras-guia-facil-y-practica/",
+    "destination": "/espejos-de-mano/como-saber-si-un-espejo-es-de-dos-caras/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-fascinante-simbolismo-del-espejo-mas-alla-del-reflejo/",
+    "destination": "/curiosidades/la-fama-de-los-espejos-reflejos-de-historia-y-cultura/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-los-4-tipos-de-espejos-y-sus-usos-especificos/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/cuantos-tipos-de-espejos-hay-una-guia-completa/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-misterio-de-la-reflexion-de-un-espejo-entiende-su-magia/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-espejo-en-fisica-desentranando-su-ciencia-y-magia/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-los-beneficios-del-espejo-mas-alla-de-la-superficie/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-fascinante-fenomeno-fisico-en-un-espejo-descubre-la-ciencia-detras-del-reflejo/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/como-saber-si-es-un-buen-espejo-consejos-practicos-para-elegir-el-mejor/",
+    "destination": "/espejos-de-mano/como-saber-si-un-espejo-tiene-buena-calidad-optica/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/descubre-como-saber-si-un-espejo-es-una-camara-oculta/",
+    "destination": "/espejos-de-mano/como-saber-si-un-espejo-es-de-dos-caras/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-como-se-llama-el-espejo-que-se-ve-del-otro-lado/",
+    "destination": "/espejos-de-mano/como-saber-si-un-espejo-es-de-dos-caras/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/por-que-los-espejos-reflejan-todo-la-ciencia-detras-del-reflejo/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/quien-invento-el-espejo-y-para-que-un-viaje-a-traves-de-la-historia/",
+    "destination": "/espejos-vintage-decorativos/historia-del-espejo-origen-y-evolucion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/ilumina-tu-belleza-con-el-mejor-espejo-de-bolsillo-con-luz-led/",
+    "destination": "/espejos-con-luz-led/mejores-espejos-de-bolsillo-con-luz-led/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/haz-tuya-la-belleza-descubre-el-espejo-de-bolsillo-personalizado/",
+    "destination": "/espejos-de-bolsillo/espejos-de-bolsillo-personalizados/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/descubre-las-mejores-ofertas-de-espejos-de-bolsillo-al-mayoreo/",
+    "destination": "/espejos-de-bolsillo/espejos-de-bolsillo-al-por-mayor/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/elegancia-y-funcionalidad-descubre-el-espejo-de-bolsillo-chanel/",
+    "destination": "/espejos-de-bolsillo/espejo-de-bolsillo-chanel-opiniones-alternativas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/encuentra-tu-reflejo-perfecto-espejos-de-bolsillo-redondos/",
+    "destination": "/espejos-de-bolsillo/espejos-de-bolsillo-redondos/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/encuentra-tu-elegancia-el-espejo-de-bolso-chanel-perfecto/",
+    "destination": "/espejos-de-bolsillo/espejo-de-bolsillo-chanel-opiniones-alternativas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/ilumina-tu-belleza-encuentra-el-espejo-de-bolso-con-luz-perfecto/",
+    "destination": "/espejos-con-luz-led/mejores-espejos-de-bolsillo-con-luz-led/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/descubre-la-precision-y-comodidad-el-mejor-espejo-de-bolso-con-aumento/",
+    "destination": "/espejos-de-aumento/espejos-de-bolsillo-con-aumento/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/elegancia-natural-encuentra-el-espejo-de-bolso-de-madera-perfecto/",
+    "destination": "/espejos-de-bolsillo/espejos-de-bolsillo-de-madera/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/ilumina-tu-belleza-encuentra-el-espejo-de-bolso-led-perfecto/",
+    "destination": "/espejos-con-luz-led/mejores-espejos-de-bolsillo-con-luz-led/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/estilo-y-funcionalidad-encuentra-el-espejo-de-bolso-para-hombre-perfecto/",
+    "destination": "/espejos-de-bolsillo/espejos-de-bolsillo-para-hombre/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/ilumina-tu-belleza-encuentra-los-mejores-espejos-de-maquillaje-con-luz/",
+    "destination": "/espejos-con-luz-led/mejores-espejos-de-mano-con-luz-led-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/brilla-con-perfeccion-los-mejores-espejos-de-maquillaje-con-luces/",
+    "destination": "/espejos-con-luz-led/mejores-espejos-de-mano-con-luz-led-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/ve-cada-detalle-encuentra-los-mejores-espejos-de-maquillaje-con-aumento/",
+    "destination": "/espejos-de-aumento/mejores-espejos-de-maquillaje-con-aumento/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/belleza-en-el-bolsillo-los-mejores-espejos-de-maquillaje-pequenos/",
+    "destination": "/espejos-de-bolsillo/mejores-espejos-de-mano-pequenos-compactos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/encuentra-los-mejores-espejos-de-maquillaje-en-amazon-tu-guia-definitiva/",
+    "destination": "/espejos-de-mano/mejores-espejos-de-mano-para-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/descubre-la-elegancia-los-mejores-espejos-de-maquillaje-en-el-corte-ingles/",
+    "destination": "/espejos-de-mano/mejores-espejos-de-mano-para-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/encanto-clasico-descubre-el-espejo-de-mano-vintage-perfecto/",
+    "destination": "/espejos-vintage-decorativos/mejores-espejos-de-mano-antiguos-y-vintage/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/estilo-y-comodidad-encuentra-el-espejo-de-cartera-perfecto/",
+    "destination": "/espejos-de-bolsillo/espejos-de-cartera-compactos/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/encanto-y-elegancia-encuentra-el-espejo-de-mano-antiguo-perfecto/",
+    "destination": "/espejos-vintage-decorativos/mejores-espejos-de-mano-antiguos-y-vintage/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/transforma-tu-rutina-de-belleza-accesorios-para-maquillar-esenciales/",
+    "destination": "/tocador-y-maquillaje/accesorios-esenciales-de-tocador-y-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/elegancia-y-funcionalidad-encuentra-el-espejo-con-mango-perfecto/",
+    "destination": "/espejos-de-mano/espejos-de-mano-con-mango-ergonomico/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/brilla-con-precision-el-mejor-espejo-de-mano-para-maquillaje/",
+    "destination": "/espejos-de-mano/mejores-espejos-de-mano-para-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/encuentra-la-perfeccion-compacta-espejos-de-mano-pequenos-para-cada-necesidad/",
+    "destination": "/espejos-de-bolsillo/mejores-espejos-de-mano-pequenos-compactos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/refleja-tu-belleza-descubre-los-mejores-espejos-de-mano/",
+    "destination": "/espejos-de-mano/mejores-espejos-de-mano-para-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/encuentra-elegancia-atemporal-con-un-espejo-de-mano-vintage/",
+    "destination": "/espejos-vintage-decorativos/mejores-espejos-de-mano-antiguos-y-vintage/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/historia-y-elegancia-encuentra-el-espejo-de-mano-antiguo-perfecto/",
+    "destination": "/espejos-vintage-decorativos/mejores-espejos-de-mano-antiguos-y-vintage/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/brilla-con-precision-encuentra-el-mejor-espejo-de-mano-con-luz/",
+    "destination": "/espejos-con-luz-led/mejores-espejos-de-mano-con-luz-led-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/la-creatividad-reflejada-encuentra-el-espejo-de-mano-con-dibujo-perfecto/",
+    "destination": "/espejos-vintage-decorativos/mejores-espejos-de-mano-antiguos-y-vintage/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/brilla-sin-gastar-de-mas-encuentra-los-mejores-espejos-de-mano-baratos/",
+    "destination": "/espejos-de-mano/espejos-de-mano-economicos-calidad-precio/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/arte-y-belleza-en-tu-bolsillo-encuentra-el-espejo-de-mano-con-dibujo-perfecto/",
+    "destination": "/espejos-vintage-decorativos/mejores-espejos-de-mano-antiguos-y-vintage/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/refleja-tu-belleza-en-cualquier-lugar-encuentra-el-espejo-de-viaje-perfecto/",
+    "destination": "/espejos-de-bolsillo/mejores-espejos-de-viaje-plegables/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/refleja-tu-estilo-encuentra-los-mejores-espejos-de-mano-decorados/",
+    "destination": "/espejos-vintage-decorativos/mejores-espejos-de-mano-antiguos-y-vintage/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/ilumina-tu-belleza-encuentra-el-espejo-tocador-led-perfecto/",
+    "destination": "/espejos-con-luz-led/mejores-espejos-de-tocador-con-luz-led/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/encuentra-el-mejor-espejo-de-mano-en-amazon-guia-de-compra/",
+    "destination": "/espejos-de-mano/mejores-espejos-de-mano-para-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/descubre-el-espejo-de-mano-miniso-perfecto-para-ti/",
+    "destination": "/espejos-de-mano/espejos-de-mano-estilo-miniso-alternativas/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/estilo-y-funcionalidad-encuentra-el-espejo-de-mano-ikea-perfecto/",
+    "destination": "/espejos-de-mano/espejos-de-tocador-estilo-nordico-ikea/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/natural-y-elegante-encuentra-el-espejo-de-mano-de-madera-perfecto/",
+    "destination": "/espejos-de-mano/mejores-espejos-de-mano-de-madera/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/encuentra-los-mejores-espejos-de-mano-en-carrefour-para-tu-rutina-de-belleza/",
+    "destination": "/espejos-de-mano/mejores-espejos-de-mano-para-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/elegancia-y-practica-encuentra-el-espejo-de-mano-primor-perfecto/",
+    "destination": "/espejos-de-mano/espejos-de-mano-perfumeria-alternativas/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/el-companero-perfecto-encuentra-el-mejor-espejo-de-mano-para-maquillaje/",
+    "destination": "/espejos-de-mano/mejores-espejos-de-mano-para-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/eleva-tu-estilo-los-mejores-complementos-de-maquillaje-para-ti/",
+    "destination": "/tocador-y-maquillaje/accesorios-esenciales-de-tocador-y-maquillaje/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-el-secreto-como-se-le-llama-a-la-luz-que-reflejan-los-espejos/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-el-origen-de-donde-proviene-la-palabra-espejo/",
+    "destination": "/espejos-vintage-decorativos/historia-del-espejo-origen-y-evolucion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/todo-lo-que-debes-saber-como-se-llama-el-espejo-normal/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-misterio-revelado-cual-es-el-color-de-los-espejos/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-el-misterio-que-significa-espejo-concavo/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-la-magia-del-espejo-convexo-que-significa/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-fascinante-viaje-como-se-invento-el-espejo/",
+    "destination": "/espejos-vintage-decorativos/historia-del-espejo-origen-y-evolucion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/un-viaje-reflejado-cuando-se-invento-el-espejo/",
+    "destination": "/espejos-vintage-decorativos/historia-del-espejo-origen-y-evolucion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/reflejos-y-magia-que-proyecta-un-espejo/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/reflejos-y-realidades-que-produce-el-espejo/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-los-secretos-donde-no-se-debe-poner-el-espejo/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-los-4-tipos-de-espejos-y-sus-aplicaciones/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/explorando-el-mundo-reflejado-que-tipos-de-espejos-hay-en-fisica/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/consejos-esenciales-donde-no-poner-un-espejo-en-el-dormitorio/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/mas-alla-del-reflejo-que-nos-refleja-un-espejo/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-secreto-brillante-que-vidrio-se-usa-para-los-espejos/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-los-tres-tipos-de-espejos-y-sus-usos/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/detecta-el-engano-como-saber-si-es-un-espejo-espia/",
+    "destination": "/espejos-de-mano/como-saber-si-un-espejo-es-de-dos-caras/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-fascinante-poder-de-los-espejos-mas-alla-del-reflejo/",
+    "destination": "/curiosidades/la-fama-de-los-espejos-reflejos-de-historia-y-cultura/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-significado-de-tener-un-espejo-en-tu-cuarto-mas-alla-del-reflejo/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-mejor-lugar-para-colocar-un-espejo-maximiza-luz-y-espacio/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-misterio-de-los-reflejos-por-que-un-espejo-refleja-algo-que-no-ve/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-primer-espejo-un-viaje-a-traves-del-tiempo-y-la-reflexion/",
+    "destination": "/espejos-vintage-decorativos/historia-del-espejo-origen-y-evolucion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-misterio-de-los-reflejos-por-que-los-espejos-reflejan-todo/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubriendo-los-secretos-que-material-es-el-espejo/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-misterio-de-los-espejos-que-hay-dentro-de-los-espejos/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-todo-sobre-los-espejos-que-es-un-espejo-y-cuales-son-sus-tipos/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-el-mundo-reflejado-como-es-la-imagen-de-un-espejo-concavo/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-los-secretos-de-los-espejos-curvos-cuales-son-los-tipos-de-espejos-curvos/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-las-diferencias-que-es-un-espejo-plano-y-un-espejo-esferico/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-es-un-espejo-plano-descubre-sus-caracteristicas-y-usos/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-al-pionero-quien-fabrico-el-espejo/",
+    "destination": "/espejos-vintage-decorativos/historia-del-espejo-origen-y-evolucion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-se-usaba-antes-del-espejo-descubre-las-alternativas-antiguas/",
+    "destination": "/espejos-vintage-decorativos/historia-del-espejo-origen-y-evolucion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/de-donde-proviene-la-palabra-espejo-descubre-el-origen-y-significado/",
+    "destination": "/espejos-vintage-decorativos/historia-del-espejo-origen-y-evolucion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/quien-invento-el-espejo-infinito-la-fascinante-historia-detras-de-esta-innovacion/",
+    "destination": "/espejos-vintage-decorativos/que-es-un-espejo-infinito-led-y-como-funciona/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/los-fascinantes-efectos-del-espejo-mas-alla-de-la-superficie/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/lo-que-refleja-un-espejo-mas-alla-de-la-imagen/",
+    "destination": "/espejos-de-mano/como-funciona-un-espejo-reflexion-y-optica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/descubre-los-usos-fascinantes-de-los-espejos-concavos/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/usos-de-los-espejos-convexos-ampliando-tu-vision/",
+    "destination": "/espejos-de-mano/tipos-de-espejos-clasificacion-y-usos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/el-lugar-perfecto-para-un-espejo-consejos-y-recomendaciones/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/por-que-no-tener-espejo-en-la-habitacion/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-pasa-con-los-espejos-en-la-noche/",
+    "destination": "/curiosidades/la-fama-de-los-espejos-reflejos-de-historia-y-cultura/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-pasa-si-pongo-un-espejo-frente-a-la-puerta-de-entrada/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-significa-colocar-un-espejo-en-la-entrada-de-la-casa/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-quiere-decir-cuando-se-rompe-un-espejo/",
+    "destination": "/curiosidades/la-fama-de-los-espejos-reflejos-de-historia-y-cultura/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/como-un-espejo-refleja-algo-oculto-misterios-y-curiosidades/",
+    "destination": "/curiosidades/la-fama-de-los-espejos-reflejos-de-historia-y-cultura/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/diferencias-entre-vidrio-y-espejo-descubre-las-distinciones-clave/",
+    "destination": "/espejos-de-mano/diferencias-entre-vidrio-y-espejo-plateado/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/donde-colocar-espejos-para-la-buena-suerte/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/donde-colocar-un-espejo-para-atraer-dinero/",
+    "destination": "/espejos-vintage-decorativos/donde-colocar-espejos-en-dormitorio-y-hogar/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-simbolizan-los-espejos-explorando-su-significado-y-uso/",
+    "destination": "/curiosidades/la-fama-de-los-espejos-reflejos-de-historia-y-cultura/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/como-hacer-para-las-sombras-queden-difuminadas-2/",
+    "destination": "/maquillaje-de-ojos/tutorial-de-maquillaje-de-ojos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/como-hacer-que-los-ojos-se-vean-mas-grandes-sin-maquillaje/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/tipos-de-maquillaje-de-ojos/",
+    "destination": "/maquillaje-de-ojos/tutorial-de-maquillaje-de-ojos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/maquillaje-tipos-de-ojos/",
+    "destination": "/maquillaje-de-ojos/tutorial-de-maquillaje-de-ojos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/sombras-maquillaje-de-ojos/",
+    "destination": "/maquillaje-de-ojos/tutorial-de-maquillaje-de-ojos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/maquillaje-de-ojos-natural/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/imagenes-de-maquillaje-de-ojos-2/",
+    "destination": "/maquillaje-de-ojos/tutorial-de-maquillaje-de-ojos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/maquillaje-de-ojos-para-principiantes/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/maquillaje-sombras-de-ojos/",
+    "destination": "/maquillaje-de-ojos/tutorial-de-maquillaje-de-ojos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/maquillaje-de-ojos-para-vestido-rojo/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/maquillaje-de-noche-para-vestido-azul/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/maquillaje-para-boda-de-noche/",
+    "destination": "/tocador-y-maquillaje/maquillaje-de-novia-e-invitadas-boda-de-noche/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/maquillaje-de-novia-de-noche/",
+    "destination": "/tocador-y-maquillaje/maquillaje-de-novia-e-invitadas-boda-de-noche/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/imagenes-de-maquillaje-de-noche/",
+    "destination": "/maquillaje-de-noche/maquillajes-de-noche-elegantes/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/que-tonos-lleva-un-maquillaje-de-noche/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/maquillaje-glam-de-noche/",
+    "destination": "/maquillaje-de-noche/maquillajes-de-noche-elegantes/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-madura/que-maquillaje-se-recomienda-para-piel-madura/",
+    "destination": "/maquillaje-piel-madura/maquillaje-para-piel-madura-60-anos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-madura/maquillaje-para-piel-madura-de-los-40-en-adelante/",
+    "destination": "/maquillaje-piel-madura/maquillaje-para-piel-madura-60-anos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-madura/maquillaje-para-piel-madura-de-50-anos/",
+    "destination": "/maquillaje-piel-madura/maquillaje-para-piel-madura-60-anos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-madura/maquillaje-de-novia-para-piel-madura/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/maquillaje-para-piel-sensible/",
+    "destination": "/maquillaje-piel-sensible/que-maquillaje-usar-si-soy-alergica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/que-usar-si-tengo-piel-sensible/",
+    "destination": "/maquillaje-piel-sensible/que-maquillaje-usar-si-soy-alergica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/que-no-usar-en-pieles-sensibles/",
+    "destination": "/maquillaje-piel-sensible/que-maquillaje-usar-si-soy-alergica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/que-sera-esta-indicada-para-pieles-sensibles/",
+    "destination": "/maquillaje-piel-sensible/que-tipo-de-crema-usar-para-piel-sensible/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/que-maquillaje-usar-si-tengo-piel-sensible/",
+    "destination": "/maquillaje-piel-sensible/que-maquillaje-usar-si-soy-alergica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/que-maquillaje-usar-si-soy-alergica-2/",
+    "destination": "/maquillaje-piel-sensible/que-maquillaje-usar-si-soy-alergica/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-para-bodas-de-noche/",
+    "destination": "/tocador-y-maquillaje/maquillaje-de-novia-e-invitadas-boda-de-noche/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/como-debe-ser-el-maquillaje-de-boda/",
+    "destination": "/tocador-y-maquillaje/maquillaje-sencillo-y-natural-para-bodas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-para-bodas-sencillo/",
+    "destination": "/tocador-y-maquillaje/maquillaje-sencillo-y-natural-para-bodas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-para-bodas-invitadas-2/",
+    "destination": "/tocador-y-maquillaje/maquillaje-de-novia-e-invitadas-boda-de-noche/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/cuanto-vale-maquillarse-para-una-boda/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-para-bodas-natural/",
+    "destination": "/tocador-y-maquillaje/maquillaje-sencillo-y-natural-para-bodas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-para-bodas-natural-2/",
+    "destination": "/tocador-y-maquillaje/maquillaje-sencillo-y-natural-para-bodas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/cuanto-se-cobra-por-peinar-y-maquillar-a-una-novia/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/que-es-el-maquillaje-de-boda/",
+    "destination": "/tocador-y-maquillaje/maquillaje-sencillo-y-natural-para-bodas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-ojos/como-hacer-para-las-sombras-queden-difuminadas/",
+    "destination": "/maquillaje-de-ojos/tutorial-de-maquillaje-de-ojos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/que-es-el-makeup-glam/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/como-lograr-un-acabado-perfecto-en-maquillaje-para-novias-con-ojos-verdes/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/consejos-de-dermatologos-sobre-maquillaje-para-piel-con-ardor/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-piel-madura/consejos-de-expertos-en-maquillaje-de-noche-para-ojos-encapotados/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/guia-paso-a-paso-de-maquillaje-para-bodas-de-noche/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/correctores-recomendados-para-maquillaje-para-piel-atopica/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/guia-paso-a-paso-de-maquillaje-para-invitadas-con-vestido-azul/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/guia-paso-a-paso-de-maquillaje-para-madrinas-de-boda/",
+    "destination": "/tocador-y-maquillaje/maquillaje-de-novia-e-invitadas-boda-de-noche/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/consejos-para-maquillaje-de-noche-para-cena-romantica/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/correctores-recomendados-para-maquillaje-para-piel-propensa-a-alergias/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/consejos-para-maquillaje-de-noche-para-evento-formal/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/inspiracion-de-maquillaje-para-bodas-en-la-playa/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/inspiracion-de-maquillaje-para-invitadas-con-vestido-rojo/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/consejos-para-maquillaje-de-noche-para-rostro-ovalado/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/cosmeticos-seguros-para-maquillaje-para-piel-atopica/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/como-aplicar-maquillaje-para-piel-con-rosacea/",
+    "destination": "/maquillaje-piel-sensible/maquillaje-para-piel-sensible-con-rosacea/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-elegante-para-maquillaje-para-bodas-de-noche/",
+    "destination": "/tocador-y-maquillaje/maquillaje-de-novia-e-invitadas-boda-de-noche/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-elegante-para-maquillaje-para-novias-con-ojos-marrones/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-glamuroso-para-maquillaje-para-bodas-de-dia/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-de-noche/como-destacar-tus-ojos-con-maquillaje-de-noche-para-rapido-y-facil/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-glamuroso-para-maquillaje-para-madrinas-de-boda/",
+    "destination": "/tocador-y-maquillaje/maquillaje-de-novia-e-invitadas-boda-de-noche/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/maquillaje-bodas/maquillaje-para-invitadas-de-maquillaje-para-bodas-de-noche/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "delete_prune_hub_301"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/guia-completa-de-maquillaje-para-piel-con-rosacea/",
+    "destination": "/maquillaje-piel-sensible/maquillaje-para-piel-sensible-con-rosacea/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/category/curiosidades/",
+    "destination": "/espejos-vintage-decorativos/",
+    "reason": "legacy_wp_category_archive"
+  },
+  {
+    "source": "/curiosidades/",
+    "destination": "/espejos-vintage-decorativos/",
+    "reason": "legacy_wp_category_root"
+  },
+  {
+    "source": "/category/resenas/",
+    "destination": "/espejos-de-mano/",
+    "reason": "legacy_wp_category_archive"
+  },
+  {
+    "source": "/resenas/",
+    "destination": "/espejos-de-mano/",
+    "reason": "legacy_wp_category_root"
+  },
+  {
+    "source": "/category/maquillaje-bodas/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_archive"
+  },
+  {
+    "source": "/maquillaje-bodas/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_root"
+  },
+  {
+    "source": "/category/maquillaje-de-noche/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_archive"
+  },
+  {
+    "source": "/maquillaje-de-noche/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_root"
+  },
+  {
+    "source": "/category/maquillaje-de-ojos/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_archive"
+  },
+  {
+    "source": "/maquillaje-de-ojos/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_root"
+  },
+  {
+    "source": "/category/maquillaje-piel-madura/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_archive"
+  },
+  {
+    "source": "/maquillaje-piel-madura/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_root"
+  },
+  {
+    "source": "/category/maquillaje-piel-sensible/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_archive"
+  },
+  {
+    "source": "/maquillaje-piel-sensible/",
+    "destination": "/tocador-y-maquillaje/",
+    "reason": "legacy_wp_category_root"
+  },
+  {
+    "source": "/category/blog/",
+    "destination": "/",
+    "reason": "legacy_wp_category_archive"
+  },
+  {
+    "source": "/blog/",
+    "destination": "/",
+    "reason": "legacy_wp_category_root"
+  }
+]
