@@ -19,6 +19,23 @@ const GONE_PREFIXES = [
   "/category/sin-categoria",
 ];
 
+const ALLOW_BOT_RE =
+  /Googlebot|Mediapartners-Google|AdsBot-Google|Google-InspectionTool|GoogleOther|Google-Safety|Google-Display-Ads-Bot|Bingbot|DuckDuckBot|Applebot|facebookexternalhit|Twitterbot|WhatsApp|LinkedInBot/i;
+
+const BLOCK_BOT_RE =
+  /Bytespider|PetalBot|GPTBot|CCBot|ClaudeBot|anthropic-ai|SemrushBot|AhrefsBot|MJ12bot|DotBot|BLEXBot|DataForSeoBot|Barkrowler|SeekportBot|YisouSpider|360Spider|Sogou|HeadlessChrome/i;
+
+function forbiddenResponse() {
+  return new NextResponse("403 Forbidden", {
+    status: 403,
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "X-Robots-Tag": "noindex, nofollow",
+      "Cache-Control": "private, no-store",
+    },
+  });
+}
+
 function goneResponse() {
   return new NextResponse("410 Gone", {
     status: 410,
@@ -31,6 +48,16 @@ function goneResponse() {
 }
 
 export function proxy(request: NextRequest) {
+  // 0. Block abusive AI/SEO scrapers & CN/SG datacenter bot traffic (0.14%-0.26% AdSense coverage)
+  //    while keeping Googlebot / AdSense / Bing / social crawlers 100% allowed and ISR static.
+  const ua = request.headers.get("user-agent") || "";
+  const country = (request.headers.get("x-vercel-ip-country") || "").toUpperCase();
+  if (!ALLOW_BOT_RE.test(ua)) {
+    if (BLOCK_BOT_RE.test(ua) || country === "CN" || country === "SG") {
+      return forbiddenResponse();
+    }
+  }
+
   const { pathname, searchParams } = request.nextUrl;
 
   // 1. WordPress query-string legacy URLs (?p=, ?page_id=, ?attachment_id=)

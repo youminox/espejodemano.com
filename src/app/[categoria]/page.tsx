@@ -10,7 +10,7 @@ import {
   getCategoryBySlug,
   getPaginatedCategoryArticles,
 } from "@/lib/content";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
@@ -31,6 +31,26 @@ export async function generateMetadata({
     title: `${cat.name}: Comparativas y Guías Técnicas`,
     description: cat.intro,
     alternates: { canonical: `${SITE_URL}/${cat.slug}/` },
+    openGraph: {
+      type: "website",
+      url: `${SITE_URL}/${cat.slug}/`,
+      title: `${cat.name}: Comparativas y Guías Técnicas | ${SITE_NAME}`,
+      description: cat.intro,
+      images: [
+        {
+          url: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+          width: 1200,
+          height: 675,
+          alt: `${cat.name} — ${SITE_NAME}`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${cat.name}: Comparativas y Guías Técnicas`,
+      description: cat.intro,
+      images: [`${SITE_URL}${DEFAULT_OG_IMAGE}`],
+    },
   };
 }
 

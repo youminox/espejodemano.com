@@ -6,7 +6,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ArticleCard from "@/components/ArticleCard";
 import Pagination from "@/components/Pagination";
 import { getCategoryBySlug, getPaginatedCategoryArticles } from "@/lib/content";
-import { SITE_URL } from "@/lib/site";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
@@ -26,7 +26,37 @@ export async function generateMetadata({
     title: `${cat.name} — Página ${pageNum}`,
     description: `${cat.intro} Página ${pageNum} del archivo temático.`,
     alternates: { canonical: `${SITE_URL}/${cat.slug}/page/${pageNum}/` },
-    robots: { index: true, follow: true },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    openGraph: {
+      type: "website",
+      url: `${SITE_URL}/${cat.slug}/page/${pageNum}/`,
+      title: `${cat.name} — Página ${pageNum} | ${SITE_NAME}`,
+      description: `${cat.intro} Página ${pageNum} del archivo temático.`,
+      images: [
+        {
+          url: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+          width: 1200,
+          height: 675,
+          alt: `${cat.name} — ${SITE_NAME}`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${cat.name} — Página ${pageNum}`,
+      description: `${cat.intro} Página ${pageNum} del archivo temático.`,
+      images: [`${SITE_URL}${DEFAULT_OG_IMAGE}`],
+    },
   };
 }
 

@@ -166,7 +166,8 @@ if (adsTxt !== "google.com, pub-1070738569472471, DIRECT, f08c47fec0942fa0") {
 const idxPath = path.join(ROOT, "data", "articles-index.json");
 if (fs.existsSync(idxPath)) {
   const idx = JSON.parse(fs.readFileSync(idxPath, "utf8"));
-  const future = idx.find((a) => a.seoStatus === "vault" && a.releaseAt > "2026-12-12");
+  const todayIso = new Date().toISOString().slice(0, 10);
+  const future = idx.find((a) => a.seoStatus === "vault" && a.releaseAt > todayIso);
   if (future) {
     const vRes = await fetch(`${base}${future.path}`);
     const vHtml = await vRes.text();

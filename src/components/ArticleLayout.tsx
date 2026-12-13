@@ -1,12 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ArticleDoc, ArticleIndexEntry, Category } from "@/lib/content";
-import { OWNER_NAME, SITE_NAME, SITE_URL } from "@/lib/site";
+import { DEFAULT_OG_IMAGE, OWNER_NAME, SITE_NAME, SITE_URL } from "@/lib/site";
 import Breadcrumbs, { JsonLd } from "@/components/Breadcrumbs";
 import ReadingProgress from "@/components/ReadingProgress";
 import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
 import ArticleCard from "@/components/ArticleCard";
 import OpenChatButton from "@/components/OpenChatButton";
+import AdSenseInArticle from "@/components/AdSenseInArticle";
 
 export default function ArticleLayout({
   doc,
@@ -40,7 +41,7 @@ export default function ArticleLayout({
       inLanguage: "es",
       datePublished: doc.datePublished,
       dateModified: doc.dateModified,
-      ...(doc.image?.src ? { image: [`${SITE_URL}${doc.image.src}`] } : {}),
+      image: [doc.image?.src ? `${SITE_URL}${doc.image.src}` : `${SITE_URL}${DEFAULT_OG_IMAGE}`],
       author: {
         "@type": "Organization",
         name: `Equipo Editorial de Óptica y Tocador — ${SITE_NAME}`,
@@ -186,6 +187,9 @@ export default function ArticleLayout({
           </nav>
         )}
 
+        {/* Verified AdSense In-Article Unit #1 (data-ad-slot=5970091293, CLS=0, collapses if unfilled) */}
+        <AdSenseInArticle />
+
         {/* Top Comparison Table for Transactional Articles */}
         {doc.comparison && doc.comparison.rows.length > 0 && (
           <section className="mb-10" aria-label="Tabla comparativa técnica">
@@ -235,6 +239,9 @@ export default function ArticleLayout({
           className="article-prose"
           dangerouslySetInnerHTML={{ __html: doc.html }}
         />
+
+        {/* Verified AdSense In-Article Unit #2 (post-prose natural reading break) */}
+        <AdSenseInArticle />
 
         {/* Contextual Amazon Card for Informational Articles */}
         {doc.type === "informational" && doc.products && doc.products.length > 0 && (

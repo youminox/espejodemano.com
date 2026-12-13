@@ -591,8 +591,8 @@
   },
   {
     "source": "/maquillaje-de-ojos/maquillaje-de-ojos-para-vestido-rojo/",
-    "destination": "/tocador-y-maquillaje/",
-    "reason": "delete_prune_hub_301"
+    "destination": "/maquillaje-de-noche/maquillaje-de-noche-para-vestido-rojo/",
+    "reason": "merge_301_google_images"
   },
   {
     "source": "/maquillaje-de-noche/maquillaje-de-noche-para-vestido-azul/",

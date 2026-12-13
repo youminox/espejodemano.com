@@ -2,6 +2,15 @@ import Link from "next/link";
 import { getCategories } from "@/lib/content";
 import OpenChatButton from "@/components/OpenChatButton";
 
+const NAV_LABELS: Record<string, string> = {
+  "espejos-de-mano": "Espejos de Mano",
+  "espejos-con-luz-led": "Con Luz LED",
+  "espejos-de-aumento": "De Aumento",
+  "espejos-de-bolsillo": "De Bolsillo",
+  "espejos-barberia-peluqueria": "Barbería",
+  "espejos-vintage-decorativos": "Vintage",
+};
+
 export default function Header() {
   const categories = getCategories();
   const topNav = categories.slice(0, 6);
@@ -34,7 +43,7 @@ export default function Header() {
               href={`/${cat.slug}/`}
               className="hover:text-[#8c5a3c] transition whitespace-nowrap"
             >
-              {cat.name.replace("Espejos ", "")}
+              {NAV_LABELS[cat.slug] || cat.name}
             </Link>
           ))}
           <Link href="/tocador-y-maquillaje/" className="hover:text-[#8c5a3c] transition whitespace-nowrap">

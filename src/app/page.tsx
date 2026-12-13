@@ -35,6 +35,49 @@ const MARQUEE_ITEMS = [
   "Análisis independientes en español",
 ];
 
+const QUICK_WIN_GUIDES = [
+  {
+    href: "/curiosidades/que-significa-una-mano-en-el-espejo-descubre-su-misterio/",
+    tag: "Óptica y Curiosidades",
+    title: "Qué significa una mano en el espejo: óptica de condensación y simbolismo",
+  },
+  {
+    href: "/espejos-de-mano/como-saber-si-un-espejo-es-de-dos-caras/",
+    tag: "Seguridad Óptica",
+    title: "Cómo saber si un espejo es de dos caras: prueba de la uña y luz",
+  },
+  {
+    href: "/resenas/refleja-tu-belleza-descubre-el-espejo-zoeva-perfecto-para-ti/",
+    tag: "Análisis de Marca",
+    title: "Espejo Zoeva de mano y tocador: análisis óptico y alternativas",
+  },
+  {
+    href: "/maquillaje-de-noche/maquillaje-de-noche-para-vestido-rojo/",
+    tag: "Maquillaje de Noche",
+    title: "Maquillaje de noche para vestido rojo: equilibrio de ojos, labios y luz",
+  },
+  {
+    href: "/maquillaje-piel-madura/que-base-de-maquillaje-es-la-apropiada-para-la-piel-madura/",
+    tag: "Piel Madura",
+    title: "Qué base de maquillaje elegir en piel madura (50 y 60 años)",
+  },
+  {
+    href: "/maquillaje-piel-sensible/que-tipo-de-crema-usar-para-piel-sensible/",
+    tag: "Piel Sensible",
+    title: "Qué crema hidratante usar antes del maquillaje en piel sensible",
+  },
+  {
+    href: "/espejos-con-luz-led/mejores-espejos-de-mano-con-luz-led-maquillaje/",
+    tag: "Luz LED",
+    title: "Mejores espejos de mano con luz LED para maquillaje sin sombras",
+  },
+  {
+    href: "/espejos-de-aumento/mejores-espejos-de-maquillaje-con-aumento/",
+    tag: "Aumento Real",
+    title: "Mejores espejos de maquillaje con aumento 5x, 10x y 15x",
+  },
+];
+
 const HOME_FAQS = [
   {
     q: "¿Qué nivel de aumento (5x, 10x, 15x o 20x) conviene elegir en un espejo de mano?",
@@ -273,6 +316,39 @@ export default function HomePage() {
                   article={article}
                   categoryName={catNameBySlug.get(article.category)}
                 />
+              ))}
+            </div>
+          </section>
+
+          {/* Direct 1-Click Links to Top GSC Traffic & Quick-Win Guides */}
+          <section aria-label="Consultas más buscadas por nuestros lectores" className="rounded-3xl border border-[#e8ddd3] bg-[#faf5ef] p-6 sm:p-9">
+            <div className="mb-6">
+              <span className="text-xs font-extrabold uppercase tracking-[0.15em] text-[#8c5a3c]">
+                Destacadas en Buscadores
+              </span>
+              <h2 className="mt-1 font-serif-editorial text-2xl sm:text-3xl font-bold text-[#1c1917]">
+                Consultas más buscadas por nuestros lectores
+              </h2>
+            </div>
+            <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+              {QUICK_WIN_GUIDES.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="group rounded-2xl border border-[#e7dcd1] bg-white p-4 transition duration-200 hover:-translate-y-0.5 hover:border-[#b67f5e] hover:shadow-sm flex flex-col justify-between gap-2"
+                >
+                  <div>
+                    <span className="text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#8c5a3c]">
+                      {item.tag}
+                    </span>
+                    <h3 className="mt-1.5 text-sm font-bold leading-snug text-[#1c1917] group-hover:text-[#8c5a3c] transition">
+                      {item.title}
+                    </h3>
+                  </div>
+                  <span className="text-xs font-semibold text-[#b67f5e] group-hover:translate-x-0.5 transition">
+                    Leer guía →
+                  </span>
+                </Link>
               ))}
             </div>
           </section>

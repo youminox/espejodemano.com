@@ -10,7 +10,7 @@ import {
   getRelatedArticles,
   isArticlePublished,
 } from "@/lib/content";
-import { SITE_URL } from "@/lib/site";
+import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
@@ -33,12 +33,37 @@ export async function generateMetadata({
 
   const published = isArticlePublished(doc);
   const canonicalUrl = `${SITE_URL}${doc.path}`;
+  const ogImage = doc.image?.src
+    ? {
+        url: `${SITE_URL}${doc.image.src}`,
+        width: doc.image.width || 1200,
+        height: doc.image.height || 675,
+        alt: doc.image.alt,
+      }
+    : {
+        url: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+        width: 1200,
+        height: 675,
+        alt: doc.title,
+      };
 
   return {
     title: doc.seoTitle || doc.title,
     description: doc.metaDescription,
     alternates: { canonical: canonicalUrl },
-    robots: published ? { index: true, follow: true } : { index: false, follow: true },
+    robots: published
+      ? {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          },
+        }
+      : { index: false, follow: true },
     openGraph: {
       type: "article",
       url: canonicalUrl,
@@ -46,9 +71,13 @@ export async function generateMetadata({
       description: doc.metaDescription,
       publishedTime: doc.datePublished,
       modifiedTime: doc.dateModified,
-      ...(doc.image?.src
-        ? { images: [{ url: `${SITE_URL}${doc.image.src}`, width: 1200, height: 675, alt: doc.image.alt }] }
-        : {}),
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: doc.seoTitle || doc.title,
+      description: doc.metaDescription,
+      images: [ogImage.url],
     },
   };
 }

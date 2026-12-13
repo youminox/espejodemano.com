@@ -194,3 +194,8 @@
 .animate-edm-marquee:hover {
   animation-play-state: paused;
 }
+
+/* Collapse unfilled AdSense slots cleanly so zero empty whitespace or boxes remain */
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
