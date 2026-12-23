@@ -22,6 +22,7 @@ export async function GET(
       { path: "/", lastmod: today, priority: "1.0" },
       ...categories.map((c) => ({ path: `/${c.slug}/`, lastmod: today, priority: "0.9" })),
       { path: "/sobre-nosotros/", lastmod: LAUNCH_DATE, priority: "0.6" },
+      { path: "/carlos-eden-lingan-borja/", lastmod: today, priority: "0.6" },
       { path: "/contacto/", lastmod: LAUNCH_DATE, priority: "0.5" },
       { path: "/aviso-legal/", lastmod: LAUNCH_DATE, priority: "0.3" },
       { path: "/politica-privacidad/", lastmod: LAUNCH_DATE, priority: "0.3" },

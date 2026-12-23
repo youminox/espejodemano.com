@@ -23,7 +23,7 @@ export default function Footer() {
               iluminación LED de alto CRI, espejos de bolsillo, barbería y organización de tocador.
             </p>
             <p className="mt-4 text-xs text-[#9c9288]">
-              Titular editorial: <strong className="text-[#dfd5cc]">{OWNER_NAME}</strong> · {OWNER_CITY} ·{" "}
+              {OWNER_CITY} ·{" "}
               <a href={`mailto:${OWNER_EMAIL}`} className="underline hover:text-white">
                 {OWNER_EMAIL}
               </a>
@@ -106,7 +106,14 @@ export default function Footer() {
 
         <div className="mt-12 border-t border-[#2c2622] pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#9c9288]">
           <p>
-            © {new Date().getFullYear()} {SITE_NAME} · Propiedad de {OWNER_NAME} ({OWNER_CITY}).
+            © {new Date().getFullYear()} {SITE_NAME} · Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#d4a585] underline underline-offset-4 hover:text-white transition"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             Participamos en el Programa de Afiliados de Amazon (amazon.es / amazon.com): algunos enlaces pueden generar comisión sin coste extra para ti.
