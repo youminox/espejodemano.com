@@ -36,9 +36,8 @@ export default function AvisoAfiliadosPage() {
       <p>
         Las recomendaciones de espejos de mano, modelos con luz LED, espejos de aumento y accesorios
         de tocador responden únicamente a criterios técnicos (calidad del vidrio, distorsión, CRI,
-        temperatura Kelvin, ergonomía y durabilidad). Todos los enlaces comerciales incluyen el
-        atributo <code>rel=&quot;nofollow sponsored&quot;</code> conforme a las directrices de
-        Google.
+        temperatura Kelvin, ergonomía y durabilidad). Todos los enlaces comerciales a Amazon están
+        claramente identificados como enlaces de afiliado para total transparencia con el lector.
       </p>
     </SimplePage>
   );
