@@ -4,6 +4,7 @@ import { ADSENSE_CLIENT, DEFAULT_OG_IMAGE, SITE_NAME, SITE_TAGLINE, SITE_URL } f
 import ClientEffects from "@/components/ClientEffects";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
 import "./globals.css";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -91,6 +92,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <ClientEffects />
         <ChatWidgetLoader />
+              <AmazonClickTracker />
       </body>
     </html>
   );
