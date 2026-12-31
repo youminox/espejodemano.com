@@ -7,6 +7,8 @@ import OpenChatButton from "@/components/OpenChatButton";
 import { JsonLd } from "@/components/Breadcrumbs";
 import MirrorOpticalSelector from "@/components/home/MirrorOpticalSelector";
 import LightTempSlider from "@/components/home/LightTempSlider";
+import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
+import { DEFAULT_MIRROR_CATALOG } from "@/lib/amazon";
 import {
   getCategories,
   getFeaturedVisualArticles,
@@ -248,6 +250,18 @@ export default function HomePage() {
 
           {/* Interactive Optical Mirror Selector */}
           <MirrorOpticalSelector />
+
+          {/* Flagship Handheld & Makeup Mirrors Showcase (Amazon Creators API ES + US fallback) */}
+          <AmazonAffiliateBox
+            variant="showcase"
+            eyebrow="Top 3 Espejos Estrella"
+            heading="Espejos de mano y maquillaje más recomendados en Amazon"
+            products={[
+              DEFAULT_MIRROR_CATALOG.LED_RECHARGEABLE,
+              DEFAULT_MIRROR_CATALOG.MAGNIFY_10X,
+              DEFAULT_MIRROR_CATALOG.POCKET_LED,
+            ]}
+          />
 
           {/* 8 Strategic Silo Hubs */}
           <section aria-label="Categorías especializadas de espejos">

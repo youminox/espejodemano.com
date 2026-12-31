@@ -231,6 +231,7 @@ export default function ArticleLayout({
           <AmazonAffiliateBox
             products={doc.products}
             heading="Análisis detallado de los modelos seleccionados"
+            variant="verdict"
           />
         )}
 

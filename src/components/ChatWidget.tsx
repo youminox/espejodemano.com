@@ -2,6 +2,10 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import {
+  type AmazonStoreRegion,
+  detectUserAmazonRegion,
+} from "@/lib/amazon";
+import {
   CHAT_ANON_KEY,
   CHAT_DEFAULT_WELCOME,
   CHAT_ENDPOINT,
@@ -18,11 +22,31 @@ interface RecommendedArticle {
   excerpt: string;
 }
 
+interface RecommendedProduct {
+  id: string;
+  badge?: string;
+  title: string;
+  subtitle?: string;
+  url: string;
+  image_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  live?: boolean;
+  region?: AmazonStoreRegion;
+  store_label?: string;
+  cta_label?: string;
+  asin?: string | null;
+}
+
 interface ChatMessage {
   id: string;
   role: "user" | "assistant";
   content: string;
   recommended?: RecommendedArticle[];
+  products?: RecommendedProduct[];
   options?: string[];
 }
 
@@ -51,6 +75,8 @@ export default function ChatWidget() {
   const [loading, setLoading] = useState(false);
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [visitorId, setVisitorId] = useState<string>("edm-visitor");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [brokenImgs, setBrokenImgs] = useState<Record<string, boolean>>({});
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: "welcome",
@@ -62,6 +88,7 @@ export default function ChatWidget() {
   const endRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    setRegion(detectUserAmazonRegion());
     const stored = localStorage.getItem("edm_visitor_id");
     if (stored) {
       setVisitorId(stored);
@@ -85,6 +112,9 @@ export default function ChatWidget() {
     const clean = text.trim();
     if (!clean || loading) return;
 
+    const detectedRegion = detectUserAmazonRegion();
+    setRegion(detectedRegion);
+
     const userMsg: ChatMessage = {
       id: `u-${Date.now()}`,
       role: "user",
@@ -106,6 +136,7 @@ export default function ChatWidget() {
         body: JSON.stringify({
           mode: "chat",
           message: clean,
+          region: detectedRegion,
           session_id: sessionId,
           visitor_id: visitorId,
           page_url: window.location.href,
@@ -123,6 +154,7 @@ export default function ChatWidget() {
             data.reply ||
             "Puedes explorar nuestras guías de espejos de mano, aumentos 5x–20x e iluminación LED en EspejoDeMano.com.",
           recommended: Array.isArray(data.recommended_articles) ? data.recommended_articles : [],
+          products: Array.isArray(data.recommended_products) ? data.recommended_products : [],
           options: Array.isArray(data.suggested_options) ? data.suggested_options : [],
         },
       ]);
@@ -163,6 +195,27 @@ export default function ChatWidget() {
     }).catch(() => {});
   }
 
+  function trackProductClick(prod: RecommendedProduct) {
+    fetch(CHAT_ENDPOINT, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        apikey: CHAT_ANON_KEY,
+        Authorization: `Bearer ${CHAT_ANON_KEY}`,
+      },
+      body: JSON.stringify({
+        mode: "track_click",
+        session_id: sessionId,
+        visitor_id: visitorId,
+        article_slug: prod.asin || prod.id,
+        article_title: prod.title,
+        category: "amazon_product",
+        target_url: prod.url,
+        page_url: window.location.href,
+      }),
+    }).catch(() => {});
+  }
+
   function handleSubmit(e: FormEvent) {
     e.preventDefault();
     sendMessage(input);
@@ -186,7 +239,7 @@ export default function ChatWidget() {
         <div
           role="dialog"
           aria-label="Asesor Óptico y de Tocador IA"
-          className="flex h-[540px] max-h-[82vh] w-[360px] max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-2xl border border-[#e3d5c8] bg-[#fcfaf7] shadow-2xl"
+          className="flex h-[560px] max-h-[84vh] w-[380px] max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-2xl border border-[#e3d5c8] bg-[#fcfaf7] shadow-2xl"
         >
           <div className="flex items-center justify-between bg-[#1c1917] px-4 py-3.5 text-white">
             <div>
@@ -207,7 +260,7 @@ export default function ChatWidget() {
             {messages.map((m) => (
               <div key={m.id} className={m.role === "user" ? "flex justify-end" : "space-y-2"}>
                 <div
-                  className={`max-w-[88%] rounded-2xl px-3.5 py-2.5 leading-relaxed ${
+                  className={`max-w-[90%] rounded-2xl px-3.5 py-2.5 leading-relaxed ${
                     m.role === "user"
                       ? "bg-[#1c1917] text-white"
                       : "border border-[#eae0d7] bg-white text-[#292524]"
@@ -215,6 +268,97 @@ export default function ChatWidget() {
                 >
                   <div className="whitespace-pre-wrap">{renderMarkdownLinks(m.content)}</div>
                 </div>
+
+                {m.products && m.products.length > 0 && (
+                  <div className="space-y-2 pl-0.5">
+                    {m.products.map((prod, idx) => {
+                      const prodRegion = prod.region || region;
+                      const storeLabel =
+                        prod.store_label || (prodRegion === "ES" ? "Amazon.es" : "Amazon.com");
+                      const isLiveEs =
+                        prodRegion === "ES" && Boolean(prod.live) && Boolean(prod.price_display);
+                      const imgKey = `${m.id}-${prod.id}-${idx}`;
+                      const showImg = Boolean(prod.image_url && !brokenImgs[imgKey]);
+
+                      return (
+                        <div
+                          key={`${prod.id}-${idx}`}
+                          className="rounded-xl border border-[#e3d2c2] bg-gradient-to-br from-[#fffdf9] to-[#f8efe6] p-2.5 shadow-xs"
+                        >
+                          <div className="flex items-start gap-2.5">
+                            {showImg && (
+                              <div className="h-14 w-14 shrink-0 rounded-lg border border-[#eadfd5] bg-white p-1 flex items-center justify-center">
+                                <img
+                                  src={prod.image_url!}
+                                  alt={prod.title}
+                                  loading="lazy"
+                                  onError={() =>
+                                    setBrokenImgs((prev) => ({ ...prev, [imgKey]: true }))
+                                  }
+                                  className="h-full w-full object-contain"
+                                />
+                              </div>
+                            )}
+
+                            <div className="min-w-0 flex-1">
+                              {prod.badge && (
+                                <span className="inline-block rounded-full bg-[#f4e6d8] px-2 py-0.5 text-[10px] font-bold text-[#7c4d31] border border-[#e6d1be]">
+                                  {prod.badge}
+                                </span>
+                              )}
+                              <p className="mt-1 text-xs font-bold leading-snug text-[#1c1917] line-clamp-2">
+                                {prod.title}
+                              </p>
+
+                              {isLiveEs && (
+                                <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                                  <span className="text-sm font-extrabold text-[#1c1917]">
+                                    {prod.price_display}
+                                  </span>
+                                  {prod.list_price_display &&
+                                    prod.list_price_display !== prod.price_display && (
+                                      <span className="text-[11px] text-[#78716c] line-through">
+                                        {prod.list_price_display}
+                                      </span>
+                                    )}
+                                  {prod.savings_percentage && prod.savings_percentage > 0 && (
+                                    <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-800">
+                                      -{prod.savings_percentage}%
+                                    </span>
+                                  )}
+                                  {prod.is_out_of_stock ? (
+                                    <span className="text-[10px] font-bold text-amber-800">
+                                      Sin stock
+                                    </span>
+                                  ) : (
+                                    prod.in_stock && (
+                                      <span className="text-[10px] font-bold text-emerald-700">
+                                        ✓ En stock
+                                      </span>
+                                    )
+                                  )}
+                                </div>
+                              )}
+
+                              <div className="mt-2">
+                                <a
+                                  href={prod.url}
+                                  target="_blank"
+                                  rel="nofollow sponsored noopener noreferrer"
+                                  onClick={() => trackProductClick(prod)}
+                                  className="inline-flex items-center gap-1 rounded-full bg-[#1c1917] px-3 py-1 text-[11px] font-bold text-white hover:bg-[#8c5a3c] transition"
+                                >
+                                  <span>Ver en {storeLabel}</span>
+                                  <span aria-hidden="true">↗</span>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
 
                 {m.recommended && m.recommended.length > 0 && (
                   <div className="space-y-1.5 pl-1">
@@ -258,7 +402,10 @@ export default function ChatWidget() {
             <div ref={endRef} />
           </div>
 
-          <form onSubmit={handleSubmit} className="flex items-center gap-2 border-t border-[#eae0d7] bg-white p-3">
+          <form
+            onSubmit={handleSubmit}
+            className="flex items-center gap-2 border-t border-[#eae0d7] bg-white p-3"
+          >
             <input
               type="text"
               value={input}
